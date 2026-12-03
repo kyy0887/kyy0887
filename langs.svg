@@ -3,13 +3,13 @@
 <rect x="1" y="1" width="698" height="242" rx="10" fill="#1a1b27" stroke="#2a2e45"/>
 <defs><clipPath id="bar-clip"><rect x="20" y="20" width="660" height="12" rx="6"/></clipPath></defs>
 <g clip-path="url(#bar-clip)">
-<rect x="20.00" y="20" width="162.13" height="12" fill="#f1e05a"/>
-<rect x="182.13" y="20" width="153.10" height="12" fill="#3572A5"/>
-<rect x="335.23" y="20" width="139.64" height="12" fill="#4F5D95"/>
-<rect x="474.87" y="20" width="102.14" height="12" fill="#3178c6"/>
-<rect x="577.01" y="20" width="42.97" height="12" fill="#ff7eb6"/>
-<rect x="619.99" y="20" width="33.57" height="12" fill="#663399"/>
-<rect x="653.55" y="20" width="9.45" height="12" fill="#f7523f"/>
+<rect x="20.00" y="20" width="162.09" height="12" fill="#f1e05a"/>
+<rect x="182.09" y="20" width="153.22" height="12" fill="#3572A5"/>
+<rect x="335.31" y="20" width="139.61" height="12" fill="#4F5D95"/>
+<rect x="474.92" y="20" width="102.12" height="12" fill="#3178c6"/>
+<rect x="577.04" y="20" width="42.96" height="12" fill="#ff7eb6"/>
+<rect x="620.00" y="20" width="33.56" height="12" fill="#663399"/>
+<rect x="653.56" y="20" width="9.44" height="12" fill="#f7523f"/>
 <rect x="663.00" y="20" width="8.46" height="12" fill="#858585"/>
 <rect x="671.46" y="20" width="3.45" height="12" fill="#e34c26"/>
 <rect x="674.91" y="20" width="2.51" height="12" fill="#336790"/>
